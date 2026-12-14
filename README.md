@@ -4,9 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Student+%40+IIT+Guwahati+🎓;Machine+Learning+%26+Deep+Learning+🤖;GANs%2C+Computer+Vision+%26+Data+Science+📊;Always+building%2C+always+learning+🚀" alt="Typing SVG" />
-  </a>
+  <img src="./assets/typing.svg" alt="Student @ IIT Guwahati | Machine Learning & Deep Learning | GANs, Computer Vision & Data Science" />
 </p>
 
 <p align="center">
@@ -116,20 +114,15 @@ me.say_hi()
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rider-pratyush&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rider-pratyush&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 </p>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rider-pratyush&theme=tokyonight&hide_border=true" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
 </p>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rider-pratyush&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rider-pratyush&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -142,14 +135,6 @@ me.say_hi()
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rider-pratyush/rider-pratyush/output/github-snake.svg" />
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/rider-pratyush/rider-pratyush/output/github-snake.svg" />
   </picture>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 💭 Quote of the Day
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
